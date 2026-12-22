@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>가온 철거 폐기물 | 상가·주택 철거 · 원상복구 · 폐기물 처리</title>
+<meta name="description" content="가온 철거 폐기물. 상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출까지 한 번에 깔끔하게. 직통 무료 상담 010-3890-1278.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://kyyok78.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="가온 철거 폐기물">
+<meta property="og:description" content="상가·주택 철거, 원상복구, 폐기물 처리 전문. 직통 상담 010-3890-1278.">
+<meta property="og:url" content="https://kyyok78.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "가온 철거 폐기물",
+  "url": "https://kyyok78.github.io/",
+  "telephone": "+82-10-3890-1278",
+  "description": "상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출 전문"
+}
+</script>
+<style>
+  /*
+   * 콘셉트 후보 3가지:
+   * 1. 노란 건설 안전표지판과 검정 철골 (강렬한 경고판 톤)
+   * 2. 노출 콘크리트 벽과 현장 작업 지시서 (담백한 무채색+안전 주황 포인트)
+   * 3. 낡은 청사진 종이 위의 설계 도면 (블루프린트 톤)
+   *
+   * 선택: 2번 — 노출 콘크리트(#f2f1ed) 바탕에 어두운 철강 슬레이트(#181c20) 헤더와
+   *       안전 주황(#e85514) 포인트. 신뢰감 있고 힘 있는 현장 전문 업체 간판 느낌.
+   */
+
+  :root {
+    --ground: #f2f1ed;
+    --surface: #ffffff;
+    --ink: #181c20;
+    --ink-muted: #525962;
+    --line: #d9d8d2;
+    --steel: #181c20;
+    --steel-2: #242a30;
+    --amber: #e85514;
+    --amber-press: #c7430a;
+    --amber-soft: #fff2ec;
+    --on-dark: #f7f7f5;
+    --on-dark-muted: #b5bcc4;
+    --radius: 14px;
+    --maxw: 960px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #111417;
+      --surface: #1b2025;
+      --ink: #f4f5f6;
+      --ink-muted: #a6afb8;
+      --line: #2d343c;
+      --steel: #0b0d10;
+      --steel-2: #161b20;
+      --amber: #f06526;
+      --amber-press: #d45218;
+      --amber-soft: #2a1d17;
+      --on-dark: #f4f5f6;
+      --on-dark-muted: #9fa8b2;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--ground);
+  }
+
+  body {
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    background: var(--ground);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 16px;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    overflow-x: hidden;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button, input, textarea, select {
+    font: inherit;
+    color: inherit;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Sticky header */
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--steel);
+    color: var(--on-dark);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .topbar-inner {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .brand-name {
+    font-family: "Black Han Sans", Pretendard, sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .topbar-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 10px;
+    background: var(--amber);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: transform 0.08s ease, background 0.12s ease;
+  }
+
+  .topbar-call:active {
+    background: var(--amber-press);
+    transform: scale(0.97);
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--steel);
+    color: var(--on-dark);
+    padding: 40px 0 46px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 10px;
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--amber),
+      var(--amber) 14px,
+      #181c20 14px,
+      #181c20 28px
+    );
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  @media (min-width: 760px) {
+    .hero {
+      padding: 64px 0 70px;
+    }
+    .hero-grid {
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 40px;
+    }
+  }
+
+  .hero-title {
+    font-family: "Black Han Sans", Pretendard, sans-serif;
+    font-size: clamp(32px, 7.5vw, 52px);
+    line-height: 1.16;
+    letter-spacing: -0.015em;
+    margin-bottom: 16px;
+  }
+
+  .hero-title span {
+    color: var(--amber);
+  }
+
+  .hero-desc {
+    color: var(--on-dark-muted);
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 480px;
+    margin-bottom: 26px;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 52px;
+    padding: 0 22px;
+    border-radius: 12px;
+    background: var(--amber);
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.12s ease;
+  }
+
+  .btn-primary:active {
+    background: var(--amber-press);
+    transform: scale(0.98);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0 20px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    color: var(--on-dark);
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.12s ease;
+  }
+
+  .btn-secondary:active {
+    background: rgba(255,255,255,0.16);
+    transform: scale(0.98);
+  }
+
+  .hero-card {
+    background: var(--steel-2);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+
+  .hero-card-label {
+    font-size: 13px;
+    color: var(--on-dark-muted);
+    margin-bottom: 6px;
+  }
+
+  .hero-phone {
+    font-family: "Barlow Condensed", "Black Han Sans", Pretendard, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #fff;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .hero-points {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--on-dark-muted);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 12px;
+  }
+
+  .hero-points li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--amber);
+    flex-shrink: 0;
+  }
+
+  /* Sections */
+  section.block {
+    padding: 44px 0;
+  }
+
+  section.block + section.block {
+    border-top: 1px solid var(--line);
+  }
+
+  .sec-head {
+    margin-bottom: 22px;
+  }
+
+  .sec-title {
+    font-family: "Black Han Sans", Pretendard, sans-serif;
+    font-size: clamp(24px, 5vw, 30px);
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+  }
+
+  .sec-sub {
+    color: var(--ink-muted);
+    font-size: 15px;
+  }
+
+  /* Services Grid */
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 640px) {
+    .services-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+  }
+
+  .service-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .service-icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    color: var(--amber);
+    margin-top: 2px;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+    color: var(--ink-muted);
+    line-height: 1.55;
+  }
+
+  /* Process */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  @media (min-width: 720px) {
+    .steps-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+  }
+
+  .step-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 16px;
+  }
+
+  .step-num {
+    font-family: "Barlow Condensed", Pretendard, sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--amber);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .step-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .step-desc {
+    font-size: 13px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* Strengths */
+  .trust-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  @media (min-width: 680px) {
+    .trust-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .trust-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+
+  .trust-item strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .trust-item span {
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+
+  /* Inquiry Builder */
+  .inquiry-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+
+  .field-group {
+    margin-bottom: 18px;
+  }
+
+  .field-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip-btn {
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 10px;
+    border: 1.5px solid var(--line);
+    background: var(--ground);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.1s ease;
+  }
+
+  .chip-btn[aria-pressed="true"] {
+    background: var(--amber-soft);
+    border-color: var(--amber);
+    color: var(--amber);
+  }
+
+  .chip-btn:active {
+    transform: scale(0.97);
+  }
+
+  .text-input, .text-area {
+    width: 100%;
+    border: 1.5px solid var(--line);
+    background: var(--ground);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 15px;
+    outline: none;
+  }
+
+  .text-input:focus, .text-area:focus {
+    border-color: var(--amber);
+    background: var(--surface);
+  }
+
+  .text-area {
+    min-height: 82px;
+    resize: vertical;
+  }
+
+  .summary-box {
+    background: var(--amber-soft);
+    border: 1px solid var(--amber);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 8px;
+    margin-bottom: 14px;
+  }
+
+  .summary-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--amber);
+    margin-bottom: 4px;
+  }
+
+  .summary-text {
+    font-size: 14px;
+    color: var(--ink);
+    white-space: pre-wrap;
+  }
+
+  .inquiry-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn-copy {
+    min-height: 52px;
+    padding: 0 20px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: var(--ground);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .btn-copy:active {
+    transform: scale(0.98);
+  }
+
+  .notice-toast {
+    font-size: 13px;
+    color: var(--amber);
+    font-weight: 600;
+    margin-top: 10px;
+    min-height: 20px;
+  }
+
+  /* Footer */
+  footer.site-footer {
+    background: var(--steel);
+    color: var(--on-dark-muted);
+    padding: 28px 0 36px;
+    font-size: 14px;
+  }
+
+  .footer-brand {
+    color: var(--on-dark);
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .footer-note {
+    margin-top: 10px;
+    font-size: 12px;
+    opacity: 0.78;
+  }
+
+  /* Sticky mobile bottom CTA */
+  .mobile-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    display: flex;
+    gap: 10px;
+  }
+
+  .mobile-cta a {
+    flex: 1;
+    min-height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .mobile-cta .cta-call {
+    background: var(--amber);
+    color: #fff;
+  }
+
+  .mobile-cta .cta-msg {
+    background: var(--ground);
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+
+  @media (min-width: 760px) {
+    .mobile-cta {
+      display: none;
+    }
+    body {
+      padding-bottom: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" rx="6" fill="#e85514"/>
+        <path d="M9 22V10h14v3H12.5v9H9z" fill="#ffffff"/>
+        <path d="M16 16h7v6h-7v-6z" fill="#181c20"/>
+      </svg>
+      <span class="brand-name">가온 철거 폐기물</span>
+    </div>
+    <a class="topbar-call" href="tel:01038901278">전화 문의</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="hero-title">철거부터<br>폐기물 처리까지<br><span>한 번에 깔끔하게.</span></h1>
+      <p class="hero-desc">
+        상가·주택·인테리어 철거와 원상복구, 건축·가정 폐기물 반출까지.<br>
+        현장에 맞는 안전한 작업과 합리적인 견적으로 책임 시공합니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="tel:01038901278">010-3890-1278 전화 상담</a>
+        <a class="btn-secondary" href="#inquiry">간편 견적 메모 작성</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-label">직통 상담 · 무료 방문 견적</div>
+      <a class="hero-phone" href="tel:01038901278">010-3890-1278</a>
+      <ul class="hero-points">
+        <li><span class="dot"></span>전화·사진으로 빠른 1차 견적 안내</li>
+        <li><span class="dot"></span>상가 원상복구 · 부분 철거 가능</li>
+        <li><span class="dot"></span>작업 후 잔재 수거 및 현장 정리 마감</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">주요 작업 분야</h2>
+      <p class="sec-sub">소규모 부분 철거부터 폐기물 일괄 반출까지 현장에 맞춰 진행합니다.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+        </svg>
+        <div>
+          <h3>상가 · 인테리어 철거</h3>
+          <p>사무실·매장 원상복구, 가벽·천장·바닥·붙박이장·간판 철거 작업을 깔끔하게 진행합니다.</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+        <div>
+          <h3>주택 · 구조물 부분 철거</h3>
+          <p>단독주택 내부 철거, 창고·가설물·욕실·주방 등 필요한 구역만 안전하게 부분 철거합니다.</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="1" y="3" width="15" height="13"/>
+          <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+          <circle cx="5.5" cy="18.5" r="2.5"/>
+          <circle cx="18.5" cy="18.5" r="2.5"/>
+        </svg>
+        <div>
+          <h3>폐기물 수집 · 반출</h3>
+          <p>철거 잔재, 인테리어·건축 폐기물, 사업장·가정 내 대형 폐기물까지 한 번에 수거해 처리합니다.</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11l3 3L22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        <div>
+          <h3>현장 정리 · 마무리</h3>
+          <p>작업 후 남은 먼지와 잔여물을 꼼꼼히 정리하고 다음 공정이 바로 가능하도록 마감합니다.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">진행 절차</h2>
+      <p class="sec-sub">복잡한 절차 없이 문의부터 마무리까지 빠르게 이어집니다.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-box">
+        <div class="step-num">01</div>
+        <div class="step-title">전화 · 사진 상담</div>
+        <div class="step-desc">작업 종류와 현장 사진을 보내 주시면 예상 범위를 안내합니다.</div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">02</div>
+        <div class="step-title">방문 실측 · 견적</div>
+        <div class="step-desc">현장을 직접 확인하고 추가 비용 없는 투명한 견적을 드립니다.</div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">03</div>
+        <div class="step-title">안전 철거 · 반출</div>
+        <div class="step-desc">주변 보양과 안전 수칙을 지켜 신속하게 철거·수거합니다.</div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">04</div>
+        <div class="step-title">정리 · 완료 확인</div>
+        <div class="step-desc">현장 청소까지 마친 뒤 고객님과 최종 상태를 확인합니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">가온 철거 폐기물의 약속</h2>
+    </div>
+    <div class="trust-list">
+      <div class="trust-item">
+        <strong>투명한 사전 견적</strong>
+        <span>현장 확인 후 작업 범위와 금액을 먼저 안내하고, 합의된 내용대로 진행합니다.</span>
+      </div>
+      <div class="trust-item">
+        <strong>신속한 일정 조율</strong>
+        <span>급한 상가 원상복구·이사 전 짐 및 폐기물 정리 일정에도 최대한 맞춰 드립니다.</span>
+      </div>
+      <div class="trust-item">
+        <strong>깔끔한 마무리</strong>
+        <span>부수는 데서 끝내지 않고 반출과 주변 정리까지 책임지고 마무리합니다.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="inquiry">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">간편 견적 문의 메모</h2>
+      <p class="sec-sub">아래 항목을 눌러 내용을 정리한 뒤 복사해서 문자로 보내시거나 바로 전화 주세요.</p>
+    </div>
+
+    <div class="inquiry-box">
+      <div class="field-group">
+        <span class="field-label">작업 종류 (복수 선택 가능)</span>
+        <div class="chip-row" id="job-chips">
+          <button type="button" class="chip-btn" data-key="job_interior" data-label="상가·인테리어 철거" aria-pressed="false">상가·인테리어 철거</button>
+          <button type="button" class="chip-btn" data-key="job_house" data-label="주택·부분 철거" aria-pressed="false">주택·부분 철거</button>
+          <button type="button" class="chip-btn" data-key="job_waste" data-label="폐기물 처리" aria-pressed="false">폐기물 처리</button>
+          <button type="button" class="chip-btn" data-key="job_restore" data-label="원상복구" aria-pressed="false">원상복구</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="area-input">지역 / 평수 (선택)</label>
+        <input id="area-input" class="text-input" type="text" placeholder="예: 양주 옥정동 상가 20평 / 주택 2층 짐 정리">
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="date-input">희망 일정 · 요청 사항</label>
+        <textarea id="date-input" class="text-area" placeholder="예: 다음 주 평일 오전 중 방문 견적 희망합니다."></textarea>
+      </div>
+
+      <div class="summary-box">
+        <div class="summary-title">문자 문의 미리보기 (길게 눌러 복사)</div>
+        <div class="summary-text" id="summary-preview" style="-webkit-user-select:all;user-select:all;">[가온 철거 폐기물 견적 문의]
+작업 종류: (선택 전)</div>
+      </div>
+
+      <div class="inquiry-actions">
+        <a class="btn-primary" href="tel:01038901278">010-3890-1278 전화하기</a>
+      </div>
+      <div class="notice-toast" id="toast" role="status" aria-live="polite">위 문구를 길게 눌러 복사한 뒤 문자로 보내시면 됩니다.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">가온 철거 폐기물</div>
+    <div>직통 상담: <a href="tel:01038901278" style="color:#fff;font-weight:700;">010-3890-1278</a></div>
+    <div class="footer-note">철거 · 원상복구 · 폐기물 수집/반출 무료 방문 견적 상담</div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="cta-call" href="tel:01038901278">전화 상담 (010-3890-1278)</a>
+  <a class="cta-msg" href="#inquiry">견적 메모</a>
+</div>
+
+<script>
+  (function() {
+    var chips = document.querySelectorAll('#job-chips .chip-btn');
+    var areaInput = document.getElementById('area-input');
+    var dateInput = document.getElementById('date-input');
+    var preview = document.getElementById('summary-preview');
+
+    function safeGet(k) {
+      try { return localStorage.getItem(k); } catch (e) { return null; }
+    }
+    function safeSet(k, v) {
+      try { localStorage.setItem(k, v); } catch (e) {}
+    }
+
+    function renderSummary() {
+      var picked = [];
+      chips.forEach(function(btn) {
+        if (btn.getAttribute('aria-pressed') === 'true') {
+          picked.push(btn.getAttribute('data-label'));
+        }
+      });
+      var lines = ['[가온 철거 폐기물 견적 문의]'];
+      lines.push('작업 종류: ' + (picked.length ? picked.join(', ') : '(선택 전)'));
+      if (areaInput.value.trim()) {
+        lines.push('지역/규모: ' + areaInput.value.trim());
+      }
+      if (dateInput.value.trim()) {
+        lines.push('일정/내용: ' + dateInput.value.trim());
+      }
+      preview.textContent = lines.join('\n');
+    }
+
+    // Restore saved values without writing defaults on load
+    chips.forEach(function(btn) {
+      var key = btn.getAttribute('data-key');
+      if (safeGet(key) === '1') {
+        btn.setAttribute('aria-pressed', 'true');
+      }
+      btn.addEventListener('click', function() {
+        var next = btn.getAttribute('aria-pressed') === 'true' ? 'false' : 'true';
+        btn.setAttribute('aria-pressed', next);
+        safeSet(key, next === 'true' ? '1' : '0');
+        renderSummary();
+      });
+    });
+
+    var savedArea = safeGet('inquiry_area');
+    if (savedArea !== null) areaInput.value = savedArea;
+    var savedDate = safeGet('inquiry_date');
+    if (savedDate !== null) dateInput.value = savedDate;
+
+    areaInput.addEventListener('input', function() {
+      safeSet('inquiry_area', areaInput.value);
+      renderSummary();
+    });
+    dateInput.addEventListener('input', function() {
+      safeSet('inquiry_date', dateInput.value);
+      renderSummary();
+    });
+
+    renderSummary();
+  })();
+</script>
+</body>
+</html>
