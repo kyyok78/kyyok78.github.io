@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>가온 철거 폐기물 | 상가·주택 철거 · 원상복구 · 폐기물 처리</title>
-<meta name="description" content="가온 철거 폐기물. 상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출까지 한 번에 깔끔하게. 직통 무료 상담 010-3890-1278.">
+<title>가온 철거 폐기물 | 양주 · 의정부 · 서울 전지역 상가·주택 철거 · 원상복구 · 폐기물 처리</title>
+<meta name="description" content="가온 철거 폐기물. 양주 · 의정부 · 서울 전지역 상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출까지 한 번에 깔끔하게. 직통 무료 상담 010-3890-1278.">
 <meta name="robots" content="index, follow">
 <meta name="naver-site-verification" content="cc48703642624a70dda31874304ce42039226fa1" />
 <link rel="canonical" href="https://kyyok78.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="가온 철거 폐기물">
-<meta property="og:description" content="상가·주택 철거, 원상복구, 폐기물 처리 전문. 직통 상담 010-3890-1278.">
+<meta property="og:title" content="가온 철거 폐기물 | 양주 · 의정부 · 서울 전지역 철거·폐기물 처리">
+<meta property="og:description" content="양주 · 의정부 · 서울 전지역 상가·주택 철거, 원상복구, 폐기물 처리 전문. 직통 상담 010-3890-1278.">
 <meta property="og:url" content="https://kyyok78.github.io/">
 <script type="application/ld+json">
 {
@@ -19,7 +19,12 @@
   "name": "가온 철거 폐기물",
   "url": "https://kyyok78.github.io/",
   "telephone": "+82-10-3890-1278",
-  "description": "상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출 전문"
+  "description": "양주·의정부·서울 전지역 상가·인테리어·주택 철거, 원상복구, 건축·가정 폐기물 수집 및 반출 전문",
+  "areaServed": [
+    { "@type": "City", "name": "양주시" },
+    { "@type": "City", "name": "의정부시" },
+    { "@type": "AdministrativeArea", "name": "서울 전지역" }
+  ]
 }
 </script>
 <style>
@@ -207,6 +212,22 @@
     }
   }
 
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(232,85,20,0.6);
+    background: rgba(232,85,20,0.14);
+    color: #ffb08a;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+
   .hero-title {
     font-family: "Black Han Sans", Pretendard, sans-serif;
     font-size: clamp(32px, 7.5vw, 52px);
@@ -234,6 +255,7 @@
   }
 
   .btn-primary {
+    white-space: nowrap;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -256,6 +278,7 @@
   }
 
   .btn-secondary {
+    white-space: nowrap;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -291,12 +314,13 @@
 
   .hero-phone {
     font-family: "Barlow Condensed", "Black Han Sans", Pretendard, sans-serif;
-    font-size: 36px;
+    font-size: clamp(26px, 3.4vw, 36px);
     font-weight: 700;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.01em;
     color: #fff;
     margin-bottom: 12px;
     display: block;
+    white-space: nowrap;
   }
 
   .hero-points {
@@ -563,6 +587,7 @@
   }
 
   .btn-copy {
+    white-space: nowrap;
     min-height: 52px;
     padding: 0 20px;
     border-radius: 12px;
@@ -601,10 +626,32 @@
     margin-bottom: 6px;
   }
 
+  .footer-region {
+    margin-top: 8px;
+    color: var(--on-dark);
+    font-weight: 600;
+    font-size: 13px;
+  }
+
   .footer-note {
     margin-top: 10px;
     font-size: 12px;
     opacity: 0.78;
+  }
+
+  .inquiry-region {
+    margin-top: -10px;
+    margin-bottom: 18px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: var(--ground);
+    border: 1px dashed var(--line);
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+
+  .inquiry-region strong {
+    color: var(--ink);
   }
 
   /* Sticky mobile bottom CTA */
@@ -630,6 +677,7 @@
     justify-content: center;
     font-weight: 700;
     font-size: 15px;
+    white-space: nowrap;
   }
 
   .mobile-cta .cta-call {
@@ -672,9 +720,10 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
+      <div class="hero-badge"><span class="dot"></span>양주 · 의정부 · 서울 전지역 방문 견적</div>
       <h1 class="hero-title">철거부터<br>폐기물 처리까지<br><span>한 번에 깔끔하게.</span></h1>
       <p class="hero-desc">
-        상가·주택·인테리어 철거와 원상복구, 건축·가정 폐기물 반출까지.<br>
+        양주 · 의정부 · 서울 전지역 상가·주택·인테리어 철거와 원상복구, 건축·가정 폐기물 반출까지.<br>
         현장에 맞는 안전한 작업과 합리적인 견적으로 책임 시공합니다.
       </p>
       <div class="hero-actions">
@@ -687,6 +736,7 @@
       <div class="hero-card-label">직통 상담 · 무료 방문 견적</div>
       <a class="hero-phone" href="tel:01038901278">010-3890-1278</a>
       <ul class="hero-points">
+        <li><span class="dot"></span>양주 · 의정부 · 서울 전지역 방문 견적</li>
         <li><span class="dot"></span>전화·사진으로 빠른 1차 견적 안내</li>
         <li><span class="dot"></span>상가 원상복구 · 부분 철거 가능</li>
         <li><span class="dot"></span>작업 후 잔재 수거 및 현장 정리 마감</li>
@@ -699,7 +749,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">주요 작업 분야</h2>
-      <p class="sec-sub">소규모 부분 철거부터 폐기물 일괄 반출까지 현장에 맞춰 진행합니다.</p>
+      <p class="sec-sub">양주 · 의정부 · 서울 전지역, 소규모 부분 철거부터 폐기물 일괄 반출까지 현장에 맞춰 진행합니다.</p>
     </div>
 
     <div class="services-grid">
@@ -808,10 +858,11 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-title">간편 견적 문의 메모</h2>
-      <p class="sec-sub">아래 항목을 눌러 내용을 정리한 뒤 복사해서 문자로 보내시거나 바로 전화 주세요.</p>
+      <p class="sec-sub">양주 · 의정부 · 서울 전지역 방문 견적 가능. 아래 항목을 눌러 내용을 정리한 뒤 복사해서 문자로 보내시거나 바로 전화 주세요.</p>
     </div>
 
     <div class="inquiry-box">
+      <div class="inquiry-region">방문 견적 지역: <strong>양주 · 의정부 · 서울 전지역</strong></div>
       <div class="field-group">
         <span class="field-label">작업 종류 (복수 선택 가능)</span>
         <div class="chip-row" id="job-chips">
@@ -849,7 +900,8 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-brand">가온 철거 폐기물</div>
-    <div>직통 상담: <a href="tel:01038901278" style="color:#fff;font-weight:700;">010-3890-1278</a></div>
+    <div>직통 상담: <a href="tel:01038901278" style="color:#fff;font-weight:700;white-space:nowrap;">010-3890-1278</a></div>
+    <div class="footer-region">영업 지역: 양주 · 의정부 · 서울 전지역</div>
     <div class="footer-note">철거 · 원상복구 · 폐기물 수집/반출 무료 방문 견적 상담</div>
   </div>
 </footer>
